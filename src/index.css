@@ -1,0 +1,69 @@
+*{
+    box-sizing: border-box;
+}
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: purple 0px 0px 20px -5px;
+}
+.card p {
+    text-align: center;
+}
+.card h1 {
+    color:rgba(118, 125, 231, 0.952);
+    text-align: center;
+}
+
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid magenta;
+    font-size: 15px;
+    background-color: white;
+    border-radius: 7px;
+}
+.swap {
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background-color:#e8e7ff;
+    cursor: pointer;
+    font-size: 20px;
+   margin-top: 40px;
+}
+
+.convert-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #1564db;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.convert-btn:hover {
+    background-color: #7b28cf ;
+
+}
+.overall {
+    display: flex;
+    gap: 20px;
+}
