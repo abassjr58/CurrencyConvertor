@@ -34,14 +34,14 @@ setError("");
 
 try {
     const response = await fetch(
-`https://frankfurter.app${amount}&from=${fromCurrency}&to=${toCurrency}`
+`https://api.frankfurter.dev/v1/latest?base=${fromCurrency}&symbols=${toCurrency}`
     );
 if (!response.ok) {
     throw new Error("Failed to fetch exchange rates");
 }
 
-const data = await resolveConfig.json();
-setResult(data.rates[toCurrency].toFixed(2));
+const data = await response.json();
+setResult((Number(amount) * data.rates[toCurrency]).toFixed(2));
  } catch (error) {
     setError("Error occurred while fetching exchange rates");
 }finally {
@@ -73,6 +73,8 @@ setResult(data.rates[toCurrency].toFixed(2));
             <option value="GBP">GBP - British Pound</option>
             <option value="JPY">JPY - Japanese Yen</option>
             <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            
           </select>
         </div>
 
@@ -90,6 +92,9 @@ setResult(data.rates[toCurrency].toFixed(2));
             <option value="GBP">GBP - British Pound</option>
             <option value="JPY">JPY - Japanese Yen</option>
             <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            
+
           </select>
         </div>
 </section>
